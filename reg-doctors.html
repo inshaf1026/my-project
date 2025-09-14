@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors</title>
+    <link rel="stylesheet" href="../2.CSS/reg-doctors.css">
+</head>
+<body>
+    <header>
+        <h1>ABC VIRTUAL</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="doctors.html" class="active">Doctors</a></li>
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="doctors-container">
+        <h2>Meet Our Doctors</h2>
+        <div class="doctor-list" >
+            <div class="doctor">
+                <h3>Dr. John Smith</h3>
+                <p>Cardiologist</p>
+                <p>Email: johnsmith@gmail.com</p>
+                <p>Phone: 1134787850</p>
+                <p>License: DOC121</p>
+                <div class="action-buttons">
+                    <button class="delete-btn"  onclick="deleteDoctor(this)">Delete</button>
+                  </div>
+                </div>
+            </div>
+           
+            <div class="doctor">
+                <h3>Dr. Daniel Brown</h3>
+                <p>Neurologist</p>
+                <p>Email: danialbr@gmail.com</p>
+                <p>Phone: 1136557588</p>
+                <p>License: DOC458</p>
+                <div class="action-buttons">
+                    <button class="delete-btn"  onclick="deleteDoctor(this)">Delete</button>
+                  </div> 
+            </div>
+            <div class="doctor">
+                <h3>Dr. Emily White</h3>
+                <p>Dermatologist</p>
+                <p>Email: emilywhite@gmail.com</p>
+                <p>Phone: 1135444624</p>
+                <p>License: DOC255</p>
+                <div class="action-buttons">
+                    <button class="delete-btn"  onclick="deleteDoctor(this)">Delete</button>
+                  </div>
+            </div>
+            <div class="doctor">
+                <h3>Dr. Adam Patel</h3>
+                <p>Orthopedic</p>
+                <p>Email: adam@gmail.com</p>
+                <p>Phone: 1138899258</p>
+                <p>License: DOC133</p>
+                <div class="action-buttons">
+                    <button class="delete-btn"  onclick="deleteDoctor(this)">Delete</button>
+                  </div>
+            </div>
+            <div class="doctor">
+                <h3>Dr. Linda Green</h3>
+                <p>Pediatrician</p>
+                <p>Email: lindagreen@gmail.com</p>
+                <p>Phone: 1135247236</p>
+                <p>License: DOC195</p>
+                <div class="action-buttons">
+                    <button class="delete-btn"  onclick="deleteDoctor(this)">Delete</button>
+                  </div>
+            </div>
+            <div class="doctor" id="doctorList"></div>
+        </div>
+    </div>
+
+    <script src="../3.JAVA SCRIPT/reg-doctors.js"></script>
+
+    <footer>
+        <p>Contact us: abcvirtual@gmail.com | 123-456-7890</p>
+        <p>&copy; 2025 ABC Virtual. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

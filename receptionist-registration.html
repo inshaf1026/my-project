@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptionist Registration - ABC Virtual</title>
+    <link rel="stylesheet" href="../2.CSS/receptionist-registration.css">
+</head>
+<body>
+    <header>
+        <h1>ABC VIRTUAL</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="receptionists.html">Receptionist</a></li>
+                <li><a href="receptionist-registration.html" class="active">Registration</a></li>
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="form-section"onsubmit="addReceptionist(); return false;">
+        <h2>Receptionist Registration</h2>
+        <form id="receptionistRegisterForm" class="form">
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone" required>
+
+            <label for="id">Receptionist ID</label>
+            <input type="text" id="id" name="id" required />
+
+            <button type="submit">Register Receptionist</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>Contact us: abcvirtual@gmail.com | 123-456-7890</p>
+        <p>&copy; 2025 ABC Virtual. All rights reserved.</p>
+    </footer>
+
+    <script src="../3.JAVA SCRIPT/receptionist-registration.js"></script>
+    
+</body>
+</html>

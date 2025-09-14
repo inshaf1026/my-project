@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptionists - ABC Virtual</title>
+    <link rel="stylesheet" href="../2.CSS/receptionists.css">
+</head>
+<body>
+    <header>
+        <h1>ABC VIRTUAL</h1>
+        <nav>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="receptionists.html" class="active">Receptionist</a></li>
+            <li><a href="admin-dashboard.html">Dashboard</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="receptionists-container">
+        <h2>Registered Receptionists</h2>
+        <div class="receptionist-list" >
+            <div class="receptionistCard">
+                <h3>Emily Carter</h3>
+                <p>Email: emily.carter@gmail.com</p>
+                <p>Phone: 077-2345678</p>
+                <p>ID: RC1001</p>
+                <div class="action-buttons">
+                  <button class="delete-btn"  onclick="deleteReceptionsist(this)">Delete</button>
+                </div>
+            </div>
+            <div class="receptionistCard">
+                <h3>Michael Thompson</h3>
+                <p>Email: michael.thompson@gmail.com</p>
+                <p>Phone: 071-9876543</p>
+                <p>ID: RC1002</p>
+                <div class="action-buttons">
+                  <button class="delete-btn"  onclick="deleteReceptionsist(this)">Delete</button>
+                </div>
+            </div>
+            <div class="receptionistCard"id="receptionistList">
+              
+              </div>
+            </div>
+        </div>
+      </div>
+
+      <script src="../3.JAVA SCRIPT/receptionist.js"></script>
+
+      <footer>
+        <p>Contact us: abcvirtual@gmail.com | 123-456-7890</p>
+        <p>&copy; 2025 ABC Virtual. All rights reserved.</p>
+    </footer>
+      
+    
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Login - ABC Virtual</title>
+    <link rel="stylesheet" href="../2.CSS/doctor-login.css">
+</head>
+<body>
+    <header>
+        <h1>ABC VIRTUAL</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="doctor-login.html" class="active">Doctor Login</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <div class="login-container" onsubmit="return doctorLogin()">
+        <h2>Doctor Login</h2>
+        <form class="login-form" id="doctorloginForm">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    
+    <footer>
+        <p>Contact us: abcvirtual@gmail.com | 123-456-7890</p>
+        <p>&copy; 2025 ABC Virtual. All rights reserved.</p>
+    </footer>
+
+    <script src="../3.JAVA SCRIPT/doctor-login.js"></script>
+    
+</body>
+</html>

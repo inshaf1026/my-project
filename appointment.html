@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>>Appointment Booking | ABC Virtual</title>
+    <link rel="stylesheet" href="../2.CSS/appointment.css">
+</head>
+<body>
+    <header>
+        <h1>ABC VIRTUAL</h1>
+        <nav>
+           <ul>
+               <li><a href="home.html">Home</a></li>
+               <li><a href="about.html">About</a></li>
+               <li><a href="contact.html">Contact</a></li>
+               <li><a href="appointment.html" class="active">Appointments</a></li>
+               <li><a href="patient-dashboard.html">Dashboard</a></li>
+           </ul>
+       </nav>
+       </header>
+    
+    
+    <div class="container" onsubmit="bookAppointment(); return false;">
+        <h2>Book an Appointment</h2>
+        <form id="appointmentForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            <label for="contact">Contact Number:</label>
+            <input type="tel" id="contact" name="contact" placeholder="Enter your phone number" required>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" placeholder="Scheduled Time" required>
+            <label for="doctor">Select a Doctor:</label>
+            <select id="doctor" name="doctor" required>
+                <option value="">-- Select a Doctor --</option>
+                <option value="Dr.Smith">Dr. John Smith - Cardiologist</option>
+                <option value="Dr.Daniel">Dr. Daniel Brown - Neurologist</option>
+                <option value="Dr.Emily">Dr. Emily White - Dermatologist</option>
+                <option value="Dr.Adam">Dr. Adam Patel - Orthopedic</option>
+                <option value="Dr.Linda">Dr. Linda Green - Pediatrician</option>
+            </select>
+            <label for="date">Select Date:</label>
+            <input type="date" id="date" name="date" required>
+            <label for="reason">Reason for Appointment:</label>
+            <textarea id="reason" name="reason" placeholder="Describe your symptoms or concerns" required></textarea>
+            <button type="submit">Book Appointment</button>
+        </form>
+    </div>
+
+    <script src="../3.JAVA SCRIPT/appointment.js"></script>
+
+    <footer>
+        <p>Contact us: abcvirtual@gmail.com | 123-456-7890</p>
+        <p>&copy; 2025 ABC Virtual. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

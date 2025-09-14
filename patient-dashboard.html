@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard</title>
+  <link rel="stylesheet" href="../2.CSS/patient-dashboard.css">
+</head>
+
+<body>
+  <header>
+    <h1>ABC VIRTUAL</h1>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="patient-login.html" class="active">Dashboard</a></li>
+        <li><a href="doctors.html"></a></li>
+        <li><a href="login.html">Logout</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard-container">
+    <h1>Welcome to Your Dashboard</h1>
+    <p>Hello, Adil Ahamed</p>
+
+    <div class="appointment-section">
+      <h2>Your Appointments</h2>
+      <div class="appointment-list">
+        <div class="appointmentCard">
+          <h3><strong> Dr.John Smith</strong></h3>
+          <p><strong>Time:</strong> 10:30 AM</p>
+          <p><strong>Date:</strong> 2025-04-20</p>
+          <p><strong>Reason:</strong>Chest pain</p>
+          <div class="action-buttons">
+            <button class="edit-btn" onclick="editAppointment(this)">Edit</button>
+            <button class="delete-btn" onclick="deleteAppointment(this)">Delete</button>
+          </div>
+        </div>
+        <div  id="appointmentList"class="appointmentCard"></div>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="appointment.html" class="btn">Book New Appointment</a>
+    </div>
+  </div>
+
+  <script src="../3.JAVA SCRIPT/patient-dashboard.js"></script>
+
+  <footer>
+    <p>Contact us: abcvirtual@gmail.com | 123-456-7890</p>
+    <p>&copy; 2025 ABC Virtual. All rights reserved.</p>
+  </footer>
+
+
+</body>
+
+</html>

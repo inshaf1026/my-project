@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Registration - ABC Virtual</title>
+    <link rel="stylesheet" href="../2.CSS/doctor-registration.css">
+</head>
+<body>
+    <header>
+        <h1>ABC VIRTUAL</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="reg-doctors.html">Doctors</a></li>
+                <li><a href="doctor-registration.html" class="active">Registration</a></li>
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <div class="registration-container" onsubmit="addDoctor(); return false;">
+        <h2>Doctor Registration</h2>
+        <form class="registration-form" id="doctorRegistrationForm">
+            <label for="name">Doctor's Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="specialization">Specialization</label>
+            <input type="text" id="specialization" name="specialization" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="license">Medical License Number</label>
+            <input type="text" id="license" name="license" required>
+
+            <button type="submit">Register Doctor</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 ABC Virtual. All rights reserved.</p>
+    </footer>
+
+    <script src="../3.JAVA SCRIPT/doctor-registration.js"></script>
+
+    
+</body>
+</html>
